@@ -1,0 +1,70 @@
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+*.flv
+*.webm
+
+# Output directories
+output/
+output_*/
+results/
+temp/
+tmp/
+
+# Video sample directory
+video_sample/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Python virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# IDE and editor files
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+*.txt
+!requirements.txt
+!README.md
+
+# Tracking data (optional - uncomment if you don't want to track CSV files)
+# *.csv
+
+# Font files (optional - uncomment if you don't want to track font files)
+# altone/ 
+config.bat
+node_modules
